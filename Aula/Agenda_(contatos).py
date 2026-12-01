@@ -1,4 +1,4 @@
-agenda = {"tiago":912312312, "andre":1293129312}
+agenda = {"tiago":912312312, "andre": 1293129312}
 while True:
 
     agenda["nome"] = input("digite o seu nome:")
